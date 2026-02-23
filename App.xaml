@@ -1,0 +1,25 @@
+﻿<Application x:Class="OOO_Posuda.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:OOO_Posuda.Converters"
+             StartupUri="Views/LoginWindow.xaml">
+    <Application.Resources>
+
+        <!-- Конвертеры  -->
+        <converters:AvailabilityToColorConverter x:Key="AvailabilityToColorConverter"/>
+        <converters:ImagePathConverter x:Key="ImagePathConverter"/>
+        <converters:NullToVisibilityConverter x:Key="NullToVisibilityConverter"/>
+
+        <!-- Стандартный конвертер -->
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+
+        <!-- Стиль для заголовков -->
+        <Style x:Key="HeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,20,0,20"/>
+        </Style>
+
+    </Application.Resources>
+</Application>
